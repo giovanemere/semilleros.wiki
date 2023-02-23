@@ -30,3 +30,17 @@ Do you know the way?
 Foo is the way...
 
 ---
+
+![alt text](image url "image Title")
+
+<img src="image url" alt="alt text" title="image Title" />
+
+ [![image alt text](image URL link)](anchor link)
+
+
+<img src="image url" alt="alt text" title="image Title" width="150"/>
+
+<img src="image url" alt="alt text" title="image Title" height="150"/>
+
+
+![text](myphoto.png){ width=60%,height:30px }
