@@ -38,8 +38,7 @@ Foo is the way...
  [![image alt text](image URL link)](anchor link)
 
 
-<img src="image url" alt="alt text" title="image Title" width="150"/>
+<img src="image [url](https://github.com/giovanemere/semilleros/blob/master/myphoto.png)" alt="alt text" title="image Title" width="150"/>
 
-<img src="image url" alt="alt text" title="image Title" height="150"/>
 
-![myphoto.png](https://github.com/giovanemere/semilleros/blob/master/myphoto.png){ width=60%,height:30px }
+![myphoto.png](https://github.com/giovanemere/semilleros/blob/master/myphoto.png){ width=10%,height:10px }
