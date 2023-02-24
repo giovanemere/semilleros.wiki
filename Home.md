@@ -30,15 +30,5 @@ Do you know the way?
 Foo is the way...
 
 ---
-
-![alt text](image url "image Title")
-
-<img src="image url" alt="alt text" title="image Title" />
-
- [![image alt text](image URL link)](anchor link)
-
-
-<img src="image [url](https://github.com/giovanemere/semilleros/blob/master/myphoto.png)" alt="alt text" title="image Title" width="150"/>
-
-
-![myphoto.png](https://github.com/giovanemere/semilleros/blob/master/myphoto.png){ width=10%,height:10px }
+#Imagenes
+![image](https://user-images.githubusercontent.com/12172387/221077994-03e9c672-dec7-4e76-853a-dad3d34d084e.png)
