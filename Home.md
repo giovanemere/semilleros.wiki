@@ -43,4 +43,4 @@ Foo is the way...
 <img src="image url" alt="alt text" title="image Title" height="150"/>
 
 
-![text](myphoto.png){ width=60%,height:30px }
+![text]([myphoto.png](https://github.com/giovanemere/semilleros/blob/master/myphoto.png)){ width=60%,height:30px }
